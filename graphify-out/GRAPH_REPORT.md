@@ -1,13 +1,18 @@
-# Graph Report - client-hunter-demo  (2026-11-11)
+# Graph Report - client-hunter-demo  (2026-11-29)
 
 ## Corpus Check
-- 159 files · ~848,303 words
+- 159 files · ~847,645 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
 - 6975 nodes · 16088 edges · 165 communities (125 shown, 33 thin omitted)
 - Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 954 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `6feb5602`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - Lt

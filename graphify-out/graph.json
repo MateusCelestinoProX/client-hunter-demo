@@ -51818,7 +51818,7 @@
       "file_type": "code",
       "norm_label": "demointrooverlay()",
       "source_file": "painel/src/components/DemoIntroOverlay.tsx",
-      "source_location": "L20"
+      "source_location": "L6"
     },
     {
       "id": "painel_src_components_desktoptopbar_desktoptopbar",
@@ -209223,7 +209223,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/src/components/DemoIntroOverlay.tsx",
-      "source_location": "L20",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -271066,5 +271066,6 @@
       "weight": 1.0
     }
   ],
-  "hyperedges": []
+  "hyperedges": [],
+  "built_at_commit": "6feb5602b51caef8e0ea2ddebec245aebe8cf52b"
 }

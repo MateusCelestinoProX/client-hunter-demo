@@ -558,9 +558,9 @@
     "semantic_hash": ""
   },
   "painel/src/components/DemoIntroOverlay.tsx": {
-    "mtime": 1794411802.6081696,
-    "seen": 1794412674.834174,
-    "ast_hash": "b4a6a90cbee84539b2a4dd85a06e358c",
+    "mtime": 1795981330.2791479,
+    "seen": 1795981492.7532318,
+    "ast_hash": "d91ce91f3fff50f5f7b688af81fcfa63",
     "semantic_hash": ""
   },
   "painel/src/components/DesktopTopBar.tsx": {
