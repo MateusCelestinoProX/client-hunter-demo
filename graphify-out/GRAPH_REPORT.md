@@ -1,7 +1,7 @@
-# Graph Report - client-hunter-demo  (2026-11-29)
+# Graph Report - client-hunter-demo  (2026-12-13)
 
 ## Corpus Check
-- 159 files · ~847,645 words
+- 159 files · ~847,731 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6feb5602`
+- Built from commit: `d9e0e1b9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

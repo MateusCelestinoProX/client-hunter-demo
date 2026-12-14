@@ -20142,7 +20142,7 @@
       "file_type": "code",
       "norm_label": "applyaccentcolor()",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L219"
+      "source_location": "L220"
     },
     {
       "id": "painel_src_components_mcposbackgroundprovider_hextorgb",
@@ -20154,7 +20154,7 @@
       "file_type": "code",
       "norm_label": "hextorgb()",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L200"
+      "source_location": "L201"
     },
     {
       "id": "painel_src_components_mcposbackgroundprovider_lightenhex",
@@ -20166,7 +20166,7 @@
       "file_type": "code",
       "norm_label": "lightenhex()",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L211"
+      "source_location": "L212"
     },
     {
       "id": "painel_src_components_mcposbackgroundprovider_mcposbackgroundprovider",
@@ -20178,7 +20178,7 @@
       "file_type": "code",
       "norm_label": "mcposbackgroundprovider()",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L290"
+      "source_location": "L291"
     },
     {
       "id": "painel_src_components_mcposbackgroundprovider_mcposbackgroundprovider_rendershader",
@@ -20190,7 +20190,7 @@
       "file_type": "code",
       "norm_label": "rendershader()",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L478"
+      "source_location": "L479"
     },
     {
       "id": "android_assets_www_mcp_os_three_min_nc_constructor",
@@ -79426,7 +79426,7 @@
       "file_type": "code",
       "norm_label": "accent_color_presets",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L176"
+      "source_location": "L177"
     },
     {
       "id": "painel_src_components_mcposbackgroundprovider_mcp_os_galleries",
@@ -79437,7 +79437,7 @@
       "file_type": "code",
       "norm_label": "mcp_os_galleries",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L65"
+      "source_location": "L66"
     },
     {
       "id": "painel_src_components_mcposbackgroundprovider_secondary_color_presets",
@@ -79448,7 +79448,7 @@
       "file_type": "code",
       "norm_label": "secondary_color_presets",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L188"
+      "source_location": "L189"
     },
     {
       "id": "painel_src_components_mcposbackgroundprovider_shader_presets",
@@ -79470,7 +79470,7 @@
       "file_type": "code",
       "norm_label": "wallpaper_presets",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L169"
+      "source_location": "L170"
     },
     {
       "id": "lib_canais",
@@ -171722,7 +171722,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L247",
+      "source_location": "L248",
       "weight": 1.0
     },
     {
@@ -171734,7 +171734,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L250",
+      "source_location": "L251",
       "weight": 1.0
     },
     {
@@ -171746,7 +171746,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L212",
+      "source_location": "L213",
       "weight": 1.0
     },
     {
@@ -171758,7 +171758,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L303",
+      "source_location": "L304",
       "weight": 1.0
     },
     {
@@ -171770,7 +171770,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L310",
+      "source_location": "L311",
       "weight": 1.0
     },
     {
@@ -175238,7 +175238,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L478",
+      "source_location": "L479",
       "weight": 1.0
     },
     {
@@ -209333,7 +209333,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L169",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -209344,7 +209344,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L176",
+      "source_location": "L177",
       "weight": 1.0
     },
     {
@@ -209355,7 +209355,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L188",
+      "source_location": "L189",
       "weight": 1.0
     },
     {
@@ -209366,7 +209366,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L200",
+      "source_location": "L201",
       "weight": 1.0
     },
     {
@@ -209377,7 +209377,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L211",
+      "source_location": "L212",
       "weight": 1.0
     },
     {
@@ -209388,7 +209388,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L219",
+      "source_location": "L220",
       "weight": 1.0
     },
     {
@@ -209410,7 +209410,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L290",
+      "source_location": "L291",
       "weight": 1.0
     },
     {
@@ -209421,7 +209421,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L65",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -271067,5 +271067,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "6feb5602b51caef8e0ea2ddebec245aebe8cf52b"
+  "built_at_commit": "d9e0e1b9fcb524acf2cc20617252f77f0882c269"
 }

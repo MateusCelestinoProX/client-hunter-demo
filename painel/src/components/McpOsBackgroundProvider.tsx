@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 
 export const SHADER_PRESETS = [
+  { id: 'auto', name: 'Modo Contínuo (3s)', desc: 'Alterna automaticamente entre todos os shaders a cada 3 segundos', description: 'Alterna automaticamente entre todos os shaders a cada 3 segundos', categoria: 'Modo Contínuo', category: 'Modo Contínuo', badge: 'Auto 3s' },
   { id: 'strands', name: 'Strands Luminosos', desc: 'Ondas volumétricas e gradientes dinâmicos de luz', description: 'Ondas volumétricas e gradientes dinâmicos de luz', categoria: 'Energia & Luz', category: 'Energia & Luz', badge: 'Energia' },
   { id: 'siderays', name: 'Side Rays', desc: 'Feixes de luz laterais cinemáticos com dispersão', description: 'Feixes de luz laterais cinemáticos com dispersão', categoria: 'Luz & Brilho', category: 'Luz & Brilho', badge: 'Cinemático' },
   { id: 'plasmawave', name: 'Plasma Wave', desc: 'Ondas orgânicas fluidas de plasma cósmico', description: 'Ondas orgânicas fluidas de plasma cósmico', categoria: 'Fluido & Eletricidade', category: 'Fluido & Eletricidade', badge: 'Fluido' },
@@ -290,7 +291,7 @@ export function applyAccentColor(hex: string, secondaryHex?: string) {
 export function McpOsBackgroundProvider() {
   const [modalAberto, setModalAberto] = useState(false);
   const [abaModal, setAbaModal] = useState<'shaders' | 'galerias' | 'wallpapers' | 'ajustes'>('shaders');
-  const [temaAtivo, setTemaAtivo] = useState<string>('strands');
+  const [temaAtivo, setTemaAtivo] = useState<string>('auto');
   const [accentColor, setAccentColor] = useState<string>('#FA4200');
   const [secondaryColor, setSecondaryColor] = useState<string>('#FF7733');
   const [modoEco, setModoEco] = useState<boolean>(true);
@@ -359,7 +360,7 @@ export function McpOsBackgroundProvider() {
 
   useEffect(() => {
     // 1. Carregar preferências salvas
-    const savedBg = localStorage.getItem('client_hunter_bg') || 'strands';
+    const savedBg = localStorage.getItem('client_hunter_bg') || 'auto';
     const savedEco = localStorage.getItem('client_hunter_eco') !== 'false';
     const savedInterval = Number(localStorage.getItem('client_hunter_interval')) || 20;
     let savedAccent = localStorage.getItem('client_hunter_accent_color') || '#FA4200';
@@ -475,18 +476,32 @@ export function McpOsBackgroundProvider() {
       ctnWebGL.style.display = 'block';
     }
 
-    function renderShader(tentativas = 0) {
+    function renderShader(shaderId: string, tentativas = 0) {
       if (typeof (window as any).renderWebGLBackground === 'function') {
         try {
-          (window as any).renderWebGLBackground(id);
+          (window as any).renderWebGLBackground(shaderId);
         } catch (e) {
           console.warn('[McpOs] Render error:', e);
         }
       } else if (tentativas < 25) {
-        setTimeout(() => renderShader(tentativas + 1), 60);
+        setTimeout(() => renderShader(shaderId, tentativas + 1), 60);
       }
     }
-    renderShader();
+
+    if (id === 'auto') {
+      const cyclePresets = SHADER_PRESETS.filter((p) => p.id !== 'auto');
+      let shaderIdx = 0;
+      const renderNext = () => {
+        if (cyclePresets.length === 0) return;
+        renderShader(cyclePresets[shaderIdx].id);
+        shaderIdx = (shaderIdx + 1) % cyclePresets.length;
+      };
+      renderNext();
+      slideshowTimerRef.current = setInterval(renderNext, 3000);
+      return;
+    }
+
+    renderShader(id);
   }, [intervaloSegundos, slideshowPausado, trocarImagemCrossfade]);
 
   useEffect(() => {
