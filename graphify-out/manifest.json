@@ -312,9 +312,9 @@
     "semantic_hash": ""
   },
   "painel/public/mcp-os/mcp-os-webgl.js": {
-    "mtime": 1797210778.8850043,
-    "seen": 1797211046.427936,
-    "ast_hash": "72f4c7e64195e1a540b429c72c74544e",
+    "mtime": 1797266534.3436377,
+    "seen": 1797266839.012699,
+    "ast_hash": "72f56db61499706dd8ca8ae649ef5839",
     "semantic_hash": ""
   },
   "painel/public/mcp-os/ogl.js": {
@@ -588,9 +588,9 @@
     "semantic_hash": ""
   },
   "painel/src/components/McpOsBackgroundProvider.tsx": {
-    "mtime": 1797210969.0682015,
-    "seen": 1797211046.427974,
-    "ast_hash": "fcdc96189e4671254ed25bd0fac32a85",
+    "mtime": 1797266534.4787471,
+    "seen": 1797266839.018125,
+    "ast_hash": "cedda679f6aadb17ccebf9597e169e7f",
     "semantic_hash": ""
   },
   "painel/src/components/MobileNavigation.tsx": {

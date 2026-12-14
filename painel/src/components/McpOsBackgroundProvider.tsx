@@ -403,10 +403,14 @@ export function McpOsBackgroundProvider() {
       });
     };
 
-    Promise.all([
-      loadScript('/mcp-os/ogl.js', true),
-      loadScript('/mcp-os/mcp-os-webgl.js', true),
-    ])
+    loadScript('/mcp-os/three.min.js', false)
+      .catch(() => {})
+      .then(() =>
+        Promise.all([
+          loadScript('/mcp-os/ogl.js', true),
+          loadScript('/mcp-os/mcp-os-webgl.js', true),
+        ])
+      )
       .then(() => setScriptsCarregados(true))
       .catch((err) => {
         console.warn('[McpOsBackground] Script load fallback:', err);
@@ -490,11 +494,29 @@ export function McpOsBackgroundProvider() {
 
     if (id === 'auto') {
       const cyclePresets = SHADER_PRESETS.filter((p) => p.id !== 'auto');
+      const shuffleQueue = (list: typeof cyclePresets, lastId: string | null = null) => {
+        const arr = list.slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        if (lastId && arr.length > 1 && arr[0].id === lastId) {
+          const swapIdx = 1 + Math.floor(Math.random() * (arr.length - 1));
+          [arr[0], arr[swapIdx]] = [arr[swapIdx], arr[0]];
+        }
+        return arr;
+      };
+      let queue = shuffleQueue(cyclePresets);
       let shaderIdx = 0;
       const renderNext = () => {
-        if (cyclePresets.length === 0) return;
-        renderShader(cyclePresets[shaderIdx].id);
-        shaderIdx = (shaderIdx + 1) % cyclePresets.length;
+        if (queue.length === 0) return;
+        const current = queue[shaderIdx];
+        shaderIdx++;
+        if (shaderIdx >= queue.length) {
+          queue = shuffleQueue(cyclePresets, current.id);
+          shaderIdx = 0;
+        }
+        renderShader(current.id);
       };
       renderNext();
       slideshowTimerRef.current = setInterval(renderNext, 3000);

@@ -440,12 +440,15 @@ function initStrands(ctn, opts = {}) {
   const geometry = new Triangle(gl);
   if (geometry.attributes.uv) delete geometry.attributes.uv;
 
+  const initStrandsW = ctn.offsetWidth || window.innerWidth || 1;
+  const initStrandsH = ctn.offsetHeight || window.innerHeight || 1;
+
   const program = new Program(gl, {
     vertex: STRANDS_VERT,
     fragment: STRANDS_FRAG,
     uniforms: {
       uTime: { value: 0 },
-      uResolution: { value: [ctn.offsetWidth, ctn.offsetHeight] },
+      uResolution: { value: [initStrandsW, initStrandsH] },
       uColors: { value: buildStrandsPalette(colors) },
       uColorCount: { value: Math.min(colors.length, MAX_COLORS) },
       uStrandCount: { value: Math.min(count, MAX_STRANDS) },
@@ -465,14 +468,14 @@ function initStrands(ctn, opts = {}) {
   });
 
   const mesh = new Mesh(gl, { geometry, program });
-  const renderTarget = new RenderTarget(gl, { width: ctn.offsetWidth, height: ctn.offsetHeight });
+  const renderTarget = new RenderTarget(gl, { width: initStrandsW, height: initStrandsH });
 
   const glassProgram = new Program(gl, {
     vertex: STRANDS_VERT,
     fragment: STRANDS_GLASS_FRAG,
     uniforms: {
       uScene: { value: renderTarget.texture },
-      uResolution: { value: [ctn.offsetWidth, ctn.offsetHeight] },
+      uResolution: { value: [initStrandsW, initStrandsH] },
       uRadius: { value: 0.46 * glassSize },
       uRefraction: { value: refraction },
       uDispersion: { value: dispersion }
@@ -2298,12 +2301,15 @@ function initDither(ctn, opts = {}) {
 
   const geometry = new Triangle(gl);
 
+  const initDitherW = ctn.offsetWidth || window.innerWidth || 1;
+  const initDitherH = ctn.offsetHeight || window.innerHeight || 1;
+
   const waveProgram = new Program(gl, {
     vertex: DITHER_WAVE_VERT,
     fragment: DITHER_WAVE_FRAG,
     uniforms: {
       time: { value: 0 },
-      resolution: { value: [ctn.offsetWidth, ctn.offsetHeight] },
+      resolution: { value: [initDitherW, initDitherH] },
       waveSpeed: { value: waveSpeed },
       waveFrequency: { value: waveFrequency },
       waveAmplitude: { value: waveAmplitude },
@@ -2315,14 +2321,14 @@ function initDither(ctn, opts = {}) {
   });
 
   const waveMesh = new Mesh(gl, { geometry, program: waveProgram });
-  const renderTarget = new RenderTarget(gl, { width: ctn.offsetWidth, height: ctn.offsetHeight });
+  const renderTarget = new RenderTarget(gl, { width: initDitherW, height: initDitherH });
 
   const ditherProgram = new Program(gl, {
     vertex: DITHER_WAVE_VERT,
     fragment: DITHER_SCREEN_FRAG,
     uniforms: {
       tDiffuse: { value: renderTarget.texture },
-      resolution: { value: [ctn.offsetWidth, ctn.offsetHeight] },
+      resolution: { value: [initDitherW, initDitherH] },
       colorNum: { value: colorNum },
       pixelSize: { value: pixelSize }
     }
@@ -9663,7 +9669,7 @@ void main(){
 
   const uniforms = {
     iResolution: {
-      value: new THREE_LIB.Vector3(container.clientWidth || 1, container.clientHeight || 1, renderer.getPixelRatio())
+      value: new THREE_LIB.Vector3(container.clientWidth || window.innerWidth || 1, container.clientHeight || window.innerHeight || 1, renderer.getPixelRatio())
     },
     iTime: { value: 0 },
     uSkew: { value: new THREE_LIB.Vector2(0, 0) },

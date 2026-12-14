@@ -20190,7 +20190,7 @@
       "file_type": "code",
       "norm_label": "rendershader()",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L479"
+      "source_location": "L483"
     },
     {
       "id": "android_assets_www_mcp_os_three_min_nc_constructor",
@@ -26466,7 +26466,7 @@
       "file_type": "code",
       "norm_label": "easepower2inout()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4375"
+      "source_location": "L4381"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_getoptimizeddpr",
@@ -26502,7 +26502,7 @@
       "file_type": "code",
       "norm_label": "hextorgb()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L540"
+      "source_location": "L543"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_hextorgbarr",
@@ -26514,7 +26514,7 @@
       "file_type": "code",
       "norm_label": "hextorgbarr()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4350"
+      "source_location": "L4356"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_hextovec4arr",
@@ -26526,7 +26526,7 @@
       "file_type": "code",
       "norm_label": "hextovec4arr()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10274"
+      "source_location": "L10280"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initacidsquares",
@@ -26538,7 +26538,7 @@
       "file_type": "code",
       "norm_label": "initacidsquares()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10290"
+      "source_location": "L10296"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initantigravity",
@@ -26550,7 +26550,7 @@
       "file_type": "code",
       "norm_label": "initantigravity()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4555"
+      "source_location": "L4561"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initaurora",
@@ -26562,7 +26562,7 @@
       "file_type": "code",
       "norm_label": "initaurora()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4718"
+      "source_location": "L4724"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initbalatro",
@@ -26574,7 +26574,7 @@
       "file_type": "code",
       "norm_label": "initbalatro()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3621"
+      "source_location": "L3627"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initbalatro_hextovec4",
@@ -26586,7 +26586,7 @@
       "file_type": "code",
       "norm_label": "hextovec4()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3630"
+      "source_location": "L3636"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initbeams",
@@ -26598,7 +26598,7 @@
       "file_type": "code",
       "norm_label": "initbeams()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7353"
+      "source_location": "L7359"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initbeams_createstackedplanesbuffergeometry",
@@ -26610,7 +26610,7 @@
       "file_type": "code",
       "norm_label": "createstackedplanesbuffergeometry()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7494"
+      "source_location": "L7500"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initbeams_extendmaterial",
@@ -26622,7 +26622,7 @@
       "file_type": "code",
       "norm_label": "extendmaterial()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7455"
+      "source_location": "L7461"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initdarkveil",
@@ -26634,7 +26634,7 @@
       "file_type": "code",
       "norm_label": "initdarkveil()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2469"
+      "source_location": "L2475"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initdither",
@@ -26646,7 +26646,7 @@
       "file_type": "code",
       "norm_label": "initdither()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2283"
+      "source_location": "L2286"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initdither_resize",
@@ -26658,7 +26658,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2333"
+      "source_location": "L2339"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initevileye",
@@ -26670,7 +26670,7 @@
       "file_type": "code",
       "norm_label": "initevileye()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7121"
+      "source_location": "L7127"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initevileye_generatenoisetexture",
@@ -26682,7 +26682,7 @@
       "file_type": "code",
       "norm_label": "generatenoisetexture()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7142"
+      "source_location": "L7148"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initevileye_generatenoisetexture_hash",
@@ -26694,7 +26694,7 @@
       "file_type": "code",
       "norm_label": "hash()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7144"
+      "source_location": "L7150"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initevileye_generatenoisetexture_noise",
@@ -26706,7 +26706,7 @@
       "file_type": "code",
       "norm_label": "noise()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7149"
+      "source_location": "L7155"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initevileye_hextovec3",
@@ -26718,7 +26718,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7135"
+      "source_location": "L7141"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initfaultyterminal",
@@ -26730,7 +26730,7 @@
       "file_type": "code",
       "norm_label": "initfaultyterminal()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3799"
+      "source_location": "L3805"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initferrofluid",
@@ -26742,7 +26742,7 @@
       "file_type": "code",
       "norm_label": "initferrofluid()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1092"
+      "source_location": "L1095"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initfloatinglines",
@@ -26754,7 +26754,7 @@
       "file_type": "code",
       "norm_label": "initfloatinglines()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7676"
+      "source_location": "L7682"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initfloatinglines_hextovec3",
@@ -26766,7 +26766,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7897"
+      "source_location": "L7903"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initghostfibers",
@@ -26778,7 +26778,7 @@
       "file_type": "code",
       "norm_label": "initghostfibers()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1884"
+      "source_location": "L1887"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initgridscan",
@@ -26790,7 +26790,7 @@
       "file_type": "code",
       "norm_label": "initgridscan()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9306"
+      "source_location": "L9312"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initgridscan_smoothdampvec2",
@@ -26802,7 +26802,7 @@
       "file_type": "code",
       "norm_label": "smoothdampvec2()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9339"
+      "source_location": "L9345"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initgridscan_srgbcolor",
@@ -26814,7 +26814,7 @@
       "file_type": "code",
       "norm_label": "srgbcolor()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9334"
+      "source_location": "L9340"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initletterglitch",
@@ -26826,7 +26826,7 @@
       "file_type": "code",
       "norm_label": "initletterglitch()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4864"
+      "source_location": "L4870"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initlightning",
@@ -26838,7 +26838,7 @@
       "file_type": "code",
       "norm_label": "initlightning()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6959"
+      "source_location": "L6965"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initlighttunnel",
@@ -26850,7 +26850,7 @@
       "file_type": "code",
       "norm_label": "initlighttunnel()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10547"
+      "source_location": "L10553"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initlinewaves",
@@ -26862,7 +26862,7 @@
       "file_type": "code",
       "norm_label": "initlinewaves()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9959"
+      "source_location": "L9965"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initlinewaves_handlemouseleave",
@@ -26874,7 +26874,7 @@
       "file_type": "code",
       "norm_label": "handlemouseleave()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10012"
+      "source_location": "L10018"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initlinewaves_handlemousemove",
@@ -26886,7 +26886,7 @@
       "file_type": "code",
       "norm_label": "handlemousemove()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10001"
+      "source_location": "L10007"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initlinewaves_hextovec3",
@@ -26898,7 +26898,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9977"
+      "source_location": "L9983"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initlinewaves_resize",
@@ -26910,7 +26910,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10176"
+      "source_location": "L10182"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initlinewaves_update",
@@ -26922,7 +26922,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10195"
+      "source_location": "L10201"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initliquidchrome",
@@ -26934,7 +26934,7 @@
       "file_type": "code",
       "norm_label": "initliquidchrome()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9803"
+      "source_location": "L9809"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initliquidchrome_handlemousemove",
@@ -26946,7 +26946,7 @@
       "file_type": "code",
       "norm_label": "handlemousemove()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9908"
+      "source_location": "L9914"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initliquidchrome_handletouchmove",
@@ -26958,7 +26958,7 @@
       "file_type": "code",
       "norm_label": "handletouchmove()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9916"
+      "source_location": "L9922"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initliquidchrome_resize",
@@ -26970,7 +26970,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9898"
+      "source_location": "L9904"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initliquidchrome_update",
@@ -26982,7 +26982,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9933"
+      "source_location": "L9939"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initliquidether",
@@ -26994,7 +26994,7 @@
       "file_type": "code",
       "norm_label": "initliquidether()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L5189"
+      "source_location": "L5195"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initliquidether_makepalettetexture",
@@ -27006,7 +27006,7 @@
       "file_type": "code",
       "norm_label": "makepalettetexture()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L5218"
+      "source_location": "L5224"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initmagicrings",
@@ -27018,7 +27018,7 @@
       "file_type": "code",
       "norm_label": "initmagicrings()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9073"
+      "source_location": "L9079"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initmoltenmetal",
@@ -27030,7 +27030,7 @@
       "file_type": "code",
       "norm_label": "initmoltenmetal()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10430"
+      "source_location": "L10436"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initmorphslider",
@@ -27042,7 +27042,7 @@
       "file_type": "code",
       "norm_label": "initmorphslider()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4379"
+      "source_location": "L4385"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initorb",
@@ -27054,7 +27054,7 @@
       "file_type": "code",
       "norm_label": "initorb()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6248"
+      "source_location": "L6254"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initorb_hextovec3",
@@ -27066,7 +27066,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6279"
+      "source_location": "L6285"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initorb_hsltorgb",
@@ -27078,7 +27078,7 @@
       "file_type": "code",
       "norm_label": "hsltorgb()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6257"
+      "source_location": "L6263"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initparticles",
@@ -27090,7 +27090,7 @@
       "file_type": "code",
       "norm_label": "initparticles()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1652"
+      "source_location": "L1655"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initpixelblast",
@@ -27102,7 +27102,7 @@
       "file_type": "code",
       "norm_label": "initpixelblast()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8760"
+      "source_location": "L8766"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initplasma",
@@ -27114,7 +27114,7 @@
       "file_type": "code",
       "norm_label": "initplasma()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L5023"
+      "source_location": "L5029"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initplasmawave",
@@ -27126,7 +27126,7 @@
       "file_type": "code",
       "norm_label": "initplasmawave()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L811"
+      "source_location": "L814"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initplasmawave_resize",
@@ -27138,7 +27138,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L872"
+      "source_location": "L875"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initprism",
@@ -27150,7 +27150,7 @@
       "file_type": "code",
       "norm_label": "initprism()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6591"
+      "source_location": "L6597"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initprismaticburst",
@@ -27162,7 +27162,7 @@
       "file_type": "code",
       "norm_label": "initprismaticburst()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6779"
+      "source_location": "L6785"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initradar",
@@ -27174,7 +27174,7 @@
       "file_type": "code",
       "norm_label": "initradar()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8272"
+      "source_location": "L8278"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initradar_handlemouseleave",
@@ -27186,7 +27186,7 @@
       "file_type": "code",
       "norm_label": "handlemouseleave()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8411"
+      "source_location": "L8417"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initradar_handlemousemove",
@@ -27198,7 +27198,7 @@
       "file_type": "code",
       "norm_label": "handlemousemove()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8400"
+      "source_location": "L8406"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initradar_hextovec3",
@@ -27210,7 +27210,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8292"
+      "source_location": "L8298"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initradar_resize",
@@ -27222,7 +27222,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8444"
+      "source_location": "L8450"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initradar_update",
@@ -27234,7 +27234,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8465"
+      "source_location": "L8471"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initripplegrid",
@@ -27246,7 +27246,7 @@
       "file_type": "code",
       "norm_label": "initripplegrid()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8505"
+      "source_location": "L8511"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initsiderays",
@@ -27258,7 +27258,7 @@
       "file_type": "code",
       "norm_label": "initsiderays()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L554"
+      "source_location": "L557"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initsilk",
@@ -27270,7 +27270,7 @@
       "file_type": "code",
       "norm_label": "initsilk()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8105"
+      "source_location": "L8111"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initsoftaurora",
@@ -27282,7 +27282,7 @@
       "file_type": "code",
       "norm_label": "initsoftaurora()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1357"
+      "source_location": "L1360"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initsoftaurora_hextovec3",
@@ -27294,7 +27294,7 @@
       "file_type": "code",
       "norm_label": "hextovec3()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1376"
+      "source_location": "L1379"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initstrands",
@@ -27318,7 +27318,7 @@
       "file_type": "code",
       "norm_label": "resize()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L485"
+      "source_location": "L488"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_inittopography",
@@ -27330,7 +27330,7 @@
       "file_type": "code",
       "norm_label": "inittopography()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3402"
+      "source_location": "L3408"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_initwebthreads",
@@ -27342,7 +27342,7 @@
       "file_type": "code",
       "norm_label": "initwebthreads()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3177"
+      "source_location": "L3183"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_isenginesuspended",
@@ -27366,7 +27366,7 @@
       "file_type": "code",
       "norm_label": "makemorphfallbacktexture()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4357"
+      "source_location": "L4363"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_mcposecoengine_constructor",
@@ -27486,7 +27486,7 @@
       "file_type": "code",
       "norm_label": "origintoflip()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L545"
+      "source_location": "L548"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_prepferrocolors",
@@ -27498,7 +27498,7 @@
       "file_type": "code",
       "norm_label": "prepferrocolors()",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1070"
+      "source_location": "L1073"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_requestanimationframe",
@@ -81617,7 +81617,7 @@
       "file_type": "code",
       "norm_label": "morph_default_images",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4169"
+      "source_location": "L4175"
     },
     {
       "id": "painel_public_mcp_os_mcp_os_webgl_morph_transitions",
@@ -81628,7 +81628,7 @@
       "file_type": "code",
       "norm_label": "morph_transitions",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4167"
+      "source_location": "L4173"
     },
     {
       "id": "android_assets_www_mcp_os_three_min",
@@ -141038,7 +141038,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10370",
+      "source_location": "L10376",
       "weight": 1.0
     },
     {
@@ -141050,7 +141050,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10413",
+      "source_location": "L10419",
       "weight": 1.0
     },
     {
@@ -141062,7 +141062,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4637",
+      "source_location": "L4643",
       "weight": 1.0
     },
     {
@@ -141074,7 +141074,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4642",
+      "source_location": "L4648",
       "weight": 1.0
     },
     {
@@ -141086,24 +141086,12 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4795",
+      "source_location": "L4801",
       "weight": 1.0
     },
     {
       "source": "painel_public_mcp_os_mcp_os_webgl_initaurora",
       "target": "painel_public_mcp_os_mcp_os_webgl_initlinewaves_resize",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4837",
-      "weight": 1.0
-    },
-    {
-      "source": "painel_public_mcp_os_mcp_os_webgl_initaurora",
-      "target": "painel_public_mcp_os_mcp_os_webgl_requestanimationframe",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -141114,6 +141102,18 @@
       "weight": 1.0
     },
     {
+      "source": "painel_public_mcp_os_mcp_os_webgl_initaurora",
+      "target": "painel_public_mcp_os_mcp_os_webgl_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
+      "source_location": "L4849",
+      "weight": 1.0
+    },
+    {
       "source": "painel_public_mcp_os_mcp_os_webgl_initbalatro",
       "target": "painel_public_mcp_os_mcp_os_webgl_getoptimizeddpr",
       "relation": "calls",
@@ -141122,7 +141122,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3711",
+      "source_location": "L3717",
       "weight": 1.0
     },
     {
@@ -141134,7 +141134,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3758",
+      "source_location": "L3764",
       "weight": 1.0
     },
     {
@@ -141146,7 +141146,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7547",
+      "source_location": "L7553",
       "weight": 1.0
     },
     {
@@ -141158,7 +141158,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7643",
+      "source_location": "L7649",
       "weight": 1.0
     },
     {
@@ -141170,7 +141170,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7650",
+      "source_location": "L7656",
       "weight": 1.0
     },
     {
@@ -141182,7 +141182,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2479",
+      "source_location": "L2485",
       "weight": 1.0
     },
     {
@@ -141194,7 +141194,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2514",
+      "source_location": "L2520",
       "weight": 1.0
     },
     {
@@ -141206,7 +141206,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2521",
+      "source_location": "L2527",
       "weight": 1.0
     },
     {
@@ -141218,7 +141218,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2293",
+      "source_location": "L2296",
       "weight": 1.0
     },
     {
@@ -141230,7 +141230,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2355",
+      "source_location": "L2361",
       "weight": 1.0
     },
     {
@@ -141242,7 +141242,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7242",
+      "source_location": "L7248",
       "weight": 1.0
     },
     {
@@ -141254,7 +141254,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7293",
+      "source_location": "L7299",
       "weight": 1.0
     },
     {
@@ -141266,7 +141266,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7308",
+      "source_location": "L7314",
       "weight": 1.0
     },
     {
@@ -141278,7 +141278,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7313",
+      "source_location": "L7319",
       "weight": 1.0
     },
     {
@@ -141290,7 +141290,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4041",
+      "source_location": "L4047",
       "weight": 1.0
     },
     {
@@ -141302,7 +141302,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4094",
+      "source_location": "L4100",
       "weight": 1.0
     },
     {
@@ -141314,7 +141314,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4106",
+      "source_location": "L4112",
       "weight": 1.0
     },
     {
@@ -141326,7 +141326,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1110",
+      "source_location": "L1113",
       "weight": 1.0
     },
     {
@@ -141338,7 +141338,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1122",
+      "source_location": "L1125",
       "weight": 1.0
     },
     {
@@ -141350,7 +141350,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1168",
+      "source_location": "L1171",
       "weight": 1.0
     },
     {
@@ -141362,7 +141362,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1194",
+      "source_location": "L1197",
       "weight": 1.0
     },
     {
@@ -141374,7 +141374,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7940",
+      "source_location": "L7946",
       "weight": 1.0
     },
     {
@@ -141386,7 +141386,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7990",
+      "source_location": "L7996",
       "weight": 1.0
     },
     {
@@ -141398,7 +141398,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8031",
+      "source_location": "L8037",
       "weight": 1.0
     },
     {
@@ -141410,7 +141410,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8063",
+      "source_location": "L8069",
       "weight": 1.0
     },
     {
@@ -141422,7 +141422,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2052",
+      "source_location": "L2055",
       "weight": 1.0
     },
     {
@@ -141434,7 +141434,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2094",
+      "source_location": "L2097",
       "weight": 1.0
     },
     {
@@ -141446,7 +141446,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2110",
+      "source_location": "L2113",
       "weight": 1.0
     },
     {
@@ -141458,7 +141458,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2118",
+      "source_location": "L2121",
       "weight": 1.0
     },
     {
@@ -141470,7 +141470,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9644",
+      "source_location": "L9650",
       "weight": 1.0
     },
     {
@@ -141482,7 +141482,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9723",
+      "source_location": "L9729",
       "weight": 1.0
     },
     {
@@ -141494,7 +141494,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9759",
+      "source_location": "L9765",
       "weight": 1.0
     },
     {
@@ -141506,7 +141506,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4930",
+      "source_location": "L4936",
       "weight": 1.0
     },
     {
@@ -141518,7 +141518,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4978",
+      "source_location": "L4984",
       "weight": 1.0
     },
     {
@@ -141530,7 +141530,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4988",
+      "source_location": "L4994",
       "weight": 1.0
     },
     {
@@ -141542,24 +141542,12 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7048",
+      "source_location": "L7054",
       "weight": 1.0
     },
     {
       "source": "painel_public_mcp_os_mcp_os_webgl_initlightning",
       "target": "painel_public_mcp_os_mcp_os_webgl_initlinewaves_resize",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7084",
-      "weight": 1.0
-    },
-    {
-      "source": "painel_public_mcp_os_mcp_os_webgl_initlightning",
-      "target": "painel_public_mcp_os_mcp_os_webgl_requestanimationframe",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -141567,6 +141555,18 @@
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
       "source_location": "L7090",
+      "weight": 1.0
+    },
+    {
+      "source": "painel_public_mcp_os_mcp_os_webgl_initlightning",
+      "target": "painel_public_mcp_os_mcp_os_webgl_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
+      "source_location": "L7096",
       "weight": 1.0
     },
     {
@@ -141578,7 +141578,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10618",
+      "source_location": "L10624",
       "weight": 1.0
     },
     {
@@ -141590,7 +141590,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10653",
+      "source_location": "L10659",
       "weight": 1.0
     },
     {
@@ -141602,7 +141602,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10215",
+      "source_location": "L10221",
       "weight": 1.0
     },
     {
@@ -141614,7 +141614,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9986",
+      "source_location": "L9992",
       "weight": 1.0
     },
     {
@@ -141626,7 +141626,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10197",
+      "source_location": "L10203",
       "weight": 1.0
     },
     {
@@ -141638,7 +141638,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9813",
+      "source_location": "L9819",
       "weight": 1.0
     },
     {
@@ -141650,7 +141650,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9942",
+      "source_location": "L9948",
       "weight": 1.0
     },
     {
@@ -141662,7 +141662,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9935",
+      "source_location": "L9941",
       "weight": 1.0
     },
     {
@@ -141674,7 +141674,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6230",
+      "source_location": "L6236",
       "weight": 1.0
     },
     {
@@ -141686,7 +141686,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6237",
+      "source_location": "L6243",
       "weight": 1.0
     },
     {
@@ -141698,7 +141698,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9174",
+      "source_location": "L9180",
       "weight": 1.0
     },
     {
@@ -141710,7 +141710,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9223",
+      "source_location": "L9229",
       "weight": 1.0
     },
     {
@@ -141722,7 +141722,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9263",
+      "source_location": "L9269",
       "weight": 1.0
     },
     {
@@ -141734,7 +141734,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10499",
+      "source_location": "L10505",
       "weight": 1.0
     },
     {
@@ -141746,7 +141746,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10531",
+      "source_location": "L10537",
       "weight": 1.0
     },
     {
@@ -141758,7 +141758,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4397",
+      "source_location": "L4403",
       "weight": 1.0
     },
     {
@@ -141770,7 +141770,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4407",
+      "source_location": "L4413",
       "weight": 1.0
     },
     {
@@ -141782,7 +141782,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4463",
+      "source_location": "L4469",
       "weight": 1.0
     },
     {
@@ -141794,7 +141794,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4479",
+      "source_location": "L4485",
       "weight": 1.0
     },
     {
@@ -141806,7 +141806,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4499",
+      "source_location": "L4505",
       "weight": 1.0
     },
     {
@@ -141818,7 +141818,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4523",
+      "source_location": "L4529",
       "weight": 1.0
     },
     {
@@ -141830,7 +141830,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6472",
+      "source_location": "L6478",
       "weight": 1.0
     },
     {
@@ -141842,7 +141842,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6496",
+      "source_location": "L6502",
       "weight": 1.0
     },
     {
@@ -141854,7 +141854,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6511",
+      "source_location": "L6517",
       "weight": 1.0
     },
     {
@@ -141866,7 +141866,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6553",
+      "source_location": "L6559",
       "weight": 1.0
     },
     {
@@ -141878,7 +141878,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6295",
+      "source_location": "L6301",
       "weight": 1.0
     },
     {
@@ -141890,7 +141890,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1745",
+      "source_location": "L1748",
       "weight": 1.0
     },
     {
@@ -141902,7 +141902,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1770",
+      "source_location": "L1773",
       "weight": 1.0
     },
     {
@@ -141914,7 +141914,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1806",
+      "source_location": "L1809",
       "weight": 1.0
     },
     {
@@ -141926,7 +141926,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1838",
+      "source_location": "L1841",
       "weight": 1.0
     },
     {
@@ -141938,7 +141938,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8972",
+      "source_location": "L8978",
       "weight": 1.0
     },
     {
@@ -141950,7 +141950,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9049",
+      "source_location": "L9055",
       "weight": 1.0
     },
     {
@@ -141962,7 +141962,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L5102",
+      "source_location": "L5108",
       "weight": 1.0
     },
     {
@@ -141974,24 +141974,12 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L5119",
+      "source_location": "L5125",
       "weight": 1.0
     },
     {
       "source": "painel_public_mcp_os_mcp_os_webgl_initplasma",
       "target": "painel_public_mcp_os_mcp_os_webgl_initlinewaves_resize",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L5151",
-      "weight": 1.0
-    },
-    {
-      "source": "painel_public_mcp_os_mcp_os_webgl_initplasma",
-      "target": "painel_public_mcp_os_mcp_os_webgl_requestanimationframe",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -142002,6 +141990,18 @@
       "weight": 1.0
     },
     {
+      "source": "painel_public_mcp_os_mcp_os_webgl_initplasma",
+      "target": "painel_public_mcp_os_mcp_os_webgl_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
+      "source_location": "L5163",
+      "weight": 1.0
+    },
+    {
       "source": "painel_public_mcp_os_mcp_os_webgl_initplasmawave",
       "target": "painel_public_mcp_os_mcp_os_webgl_getoptimizeddpr",
       "relation": "calls",
@@ -142010,7 +142010,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L825",
+      "source_location": "L828",
       "weight": 1.0
     },
     {
@@ -142022,7 +142022,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L848",
+      "source_location": "L851",
       "weight": 1.0
     },
     {
@@ -142034,7 +142034,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L892",
+      "source_location": "L895",
       "weight": 1.0
     },
     {
@@ -142046,24 +142046,12 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6695",
+      "source_location": "L6701",
       "weight": 1.0
     },
     {
       "source": "painel_public_mcp_os_mcp_os_webgl_initprism",
       "target": "painel_public_mcp_os_mcp_os_webgl_initlinewaves_resize",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6742",
-      "weight": 1.0
-    },
-    {
-      "source": "painel_public_mcp_os_mcp_os_webgl_initprism",
-      "target": "painel_public_mcp_os_mcp_os_webgl_requestanimationframe",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -142074,6 +142062,18 @@
       "weight": 1.0
     },
     {
+      "source": "painel_public_mcp_os_mcp_os_webgl_initprism",
+      "target": "painel_public_mcp_os_mcp_os_webgl_requestanimationframe",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
+      "source_location": "L6754",
+      "weight": 1.0
+    },
+    {
       "source": "painel_public_mcp_os_mcp_os_webgl_initprismaticburst",
       "target": "painel_public_mcp_os_mcp_os_webgl_getoptimizeddpr",
       "relation": "calls",
@@ -142082,7 +142082,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6885",
+      "source_location": "L6891",
       "weight": 1.0
     },
     {
@@ -142094,7 +142094,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6922",
+      "source_location": "L6928",
       "weight": 1.0
     },
     {
@@ -142106,7 +142106,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6928",
+      "source_location": "L6934",
       "weight": 1.0
     },
     {
@@ -142118,7 +142118,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8385",
+      "source_location": "L8391",
       "weight": 1.0
     },
     {
@@ -142130,7 +142130,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8431",
+      "source_location": "L8437",
       "weight": 1.0
     },
     {
@@ -142142,7 +142142,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8485",
+      "source_location": "L8491",
       "weight": 1.0
     },
     {
@@ -142154,7 +142154,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8467",
+      "source_location": "L8473",
       "weight": 1.0
     },
     {
@@ -142166,7 +142166,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8530",
+      "source_location": "L8536",
       "weight": 1.0
     },
     {
@@ -142178,7 +142178,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8656",
+      "source_location": "L8662",
       "weight": 1.0
     },
     {
@@ -142190,7 +142190,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8710",
+      "source_location": "L8716",
       "weight": 1.0
     },
     {
@@ -142202,7 +142202,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8724",
+      "source_location": "L8730",
       "weight": 1.0
     },
     {
@@ -142214,7 +142214,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L568",
+      "source_location": "L571",
       "weight": 1.0
     },
     {
@@ -142226,7 +142226,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L643",
+      "source_location": "L646",
       "weight": 1.0
     },
     {
@@ -142238,7 +142238,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L648",
+      "source_location": "L651",
       "weight": 1.0
     },
     {
@@ -142250,7 +142250,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L677",
+      "source_location": "L680",
       "weight": 1.0
     },
     {
@@ -142262,7 +142262,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8205",
+      "source_location": "L8211",
       "weight": 1.0
     },
     {
@@ -142274,7 +142274,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8243",
+      "source_location": "L8249",
       "weight": 1.0
     },
     {
@@ -142286,7 +142286,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8248",
+      "source_location": "L8254",
       "weight": 1.0
     },
     {
@@ -142298,7 +142298,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1541",
+      "source_location": "L1544",
       "weight": 1.0
     },
     {
@@ -142310,7 +142310,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1565",
+      "source_location": "L1568",
       "weight": 1.0
     },
     {
@@ -142322,7 +142322,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1591",
+      "source_location": "L1594",
       "weight": 1.0
     },
     {
@@ -142334,7 +142334,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1616",
+      "source_location": "L1619",
       "weight": 1.0
     },
     {
@@ -142358,7 +142358,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L449",
+      "source_location": "L452",
       "weight": 1.0
     },
     {
@@ -142370,7 +142370,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L500",
+      "source_location": "L503",
       "weight": 1.0
     },
     {
@@ -142382,7 +142382,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3511",
+      "source_location": "L3517",
       "weight": 1.0
     },
     {
@@ -142394,7 +142394,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3540",
+      "source_location": "L3546",
       "weight": 1.0
     },
     {
@@ -142406,7 +142406,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3580",
+      "source_location": "L3586",
       "weight": 1.0
     },
     {
@@ -142418,7 +142418,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3292",
+      "source_location": "L3298",
       "weight": 1.0
     },
     {
@@ -142430,7 +142430,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3301",
+      "source_location": "L3307",
       "weight": 1.0
     },
     {
@@ -142442,7 +142442,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3364",
+      "source_location": "L3370",
       "weight": 1.0
     },
     {
@@ -174482,7 +174482,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3630",
+      "source_location": "L3636",
       "weight": 1.0
     },
     {
@@ -174494,7 +174494,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7455",
+      "source_location": "L7461",
       "weight": 1.0
     },
     {
@@ -174506,7 +174506,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7494",
+      "source_location": "L7500",
       "weight": 1.0
     },
     {
@@ -174518,7 +174518,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7142",
+      "source_location": "L7148",
       "weight": 1.0
     },
     {
@@ -174530,7 +174530,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7149",
+      "source_location": "L7155",
       "weight": 1.0
     },
     {
@@ -174542,7 +174542,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9334",
+      "source_location": "L9340",
       "weight": 1.0
     },
     {
@@ -174554,7 +174554,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9339",
+      "source_location": "L9345",
       "weight": 1.0
     },
     {
@@ -174566,7 +174566,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9977",
+      "source_location": "L9983",
       "weight": 1.0
     },
     {
@@ -174578,7 +174578,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L5218",
+      "source_location": "L5224",
       "weight": 1.0
     },
     {
@@ -175238,7 +175238,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "painel/src/components/McpOsBackgroundProvider.tsx",
-      "source_location": "L479",
+      "source_location": "L483",
       "weight": 1.0
     },
     {
@@ -201743,7 +201743,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10274",
+      "source_location": "L10280",
       "weight": 1.0
     },
     {
@@ -201754,7 +201754,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10290",
+      "source_location": "L10296",
       "weight": 1.0
     },
     {
@@ -201765,7 +201765,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10430",
+      "source_location": "L10436",
       "weight": 1.0
     },
     {
@@ -201776,7 +201776,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10547",
+      "source_location": "L10553",
       "weight": 1.0
     },
     {
@@ -201787,7 +201787,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1070",
+      "source_location": "L1073",
       "weight": 1.0
     },
     {
@@ -201798,7 +201798,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1092",
+      "source_location": "L1095",
       "weight": 1.0
     },
     {
@@ -201831,7 +201831,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1357",
+      "source_location": "L1360",
       "weight": 1.0
     },
     {
@@ -201853,7 +201853,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1652",
+      "source_location": "L1655",
       "weight": 1.0
     },
     {
@@ -201875,7 +201875,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1884",
+      "source_location": "L1887",
       "weight": 1.0
     },
     {
@@ -201897,7 +201897,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2283",
+      "source_location": "L2286",
       "weight": 1.0
     },
     {
@@ -201908,7 +201908,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2469",
+      "source_location": "L2475",
       "weight": 1.0
     },
     {
@@ -201919,7 +201919,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3177",
+      "source_location": "L3183",
       "weight": 1.0
     },
     {
@@ -201930,7 +201930,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3402",
+      "source_location": "L3408",
       "weight": 1.0
     },
     {
@@ -201941,7 +201941,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3621",
+      "source_location": "L3627",
       "weight": 1.0
     },
     {
@@ -201952,7 +201952,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L3799",
+      "source_location": "L3805",
       "weight": 1.0
     },
     {
@@ -201985,7 +201985,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4167",
+      "source_location": "L4173",
       "weight": 1.0
     },
     {
@@ -201996,7 +201996,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4169",
+      "source_location": "L4175",
       "weight": 1.0
     },
     {
@@ -202007,7 +202007,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4350",
+      "source_location": "L4356",
       "weight": 1.0
     },
     {
@@ -202018,7 +202018,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4357",
+      "source_location": "L4363",
       "weight": 1.0
     },
     {
@@ -202029,7 +202029,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4375",
+      "source_location": "L4381",
       "weight": 1.0
     },
     {
@@ -202040,7 +202040,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4379",
+      "source_location": "L4385",
       "weight": 1.0
     },
     {
@@ -202051,7 +202051,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4555",
+      "source_location": "L4561",
       "weight": 1.0
     },
     {
@@ -202062,7 +202062,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4718",
+      "source_location": "L4724",
       "weight": 1.0
     },
     {
@@ -202073,7 +202073,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L4864",
+      "source_location": "L4870",
       "weight": 1.0
     },
     {
@@ -202084,7 +202084,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L5023",
+      "source_location": "L5029",
       "weight": 1.0
     },
     {
@@ -202095,7 +202095,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L5189",
+      "source_location": "L5195",
       "weight": 1.0
     },
     {
@@ -202106,7 +202106,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L540",
+      "source_location": "L543",
       "weight": 1.0
     },
     {
@@ -202117,7 +202117,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L545",
+      "source_location": "L548",
       "weight": 1.0
     },
     {
@@ -202128,7 +202128,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L554",
+      "source_location": "L557",
       "weight": 1.0
     },
     {
@@ -202139,7 +202139,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6248",
+      "source_location": "L6254",
       "weight": 1.0
     },
     {
@@ -202150,7 +202150,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6591",
+      "source_location": "L6597",
       "weight": 1.0
     },
     {
@@ -202161,7 +202161,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6779",
+      "source_location": "L6785",
       "weight": 1.0
     },
     {
@@ -202172,7 +202172,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6959",
+      "source_location": "L6965",
       "weight": 1.0
     },
     {
@@ -202183,7 +202183,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7121",
+      "source_location": "L7127",
       "weight": 1.0
     },
     {
@@ -202194,7 +202194,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7353",
+      "source_location": "L7359",
       "weight": 1.0
     },
     {
@@ -202205,7 +202205,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7676",
+      "source_location": "L7682",
       "weight": 1.0
     },
     {
@@ -202216,7 +202216,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8105",
+      "source_location": "L8111",
       "weight": 1.0
     },
     {
@@ -202227,7 +202227,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L811",
+      "source_location": "L814",
       "weight": 1.0
     },
     {
@@ -202238,7 +202238,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8272",
+      "source_location": "L8278",
       "weight": 1.0
     },
     {
@@ -202249,7 +202249,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8505",
+      "source_location": "L8511",
       "weight": 1.0
     },
     {
@@ -202260,7 +202260,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8760",
+      "source_location": "L8766",
       "weight": 1.0
     },
     {
@@ -202271,7 +202271,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9073",
+      "source_location": "L9079",
       "weight": 1.0
     },
     {
@@ -202282,7 +202282,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9306",
+      "source_location": "L9312",
       "weight": 1.0
     },
     {
@@ -202304,7 +202304,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9803",
+      "source_location": "L9809",
       "weight": 1.0
     },
     {
@@ -202315,7 +202315,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9959",
+      "source_location": "L9965",
       "weight": 1.0
     },
     {
@@ -202326,7 +202326,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2333",
+      "source_location": "L2339",
       "weight": 1.0
     },
     {
@@ -202337,7 +202337,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7135",
+      "source_location": "L7141",
       "weight": 1.0
     },
     {
@@ -202348,7 +202348,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7144",
+      "source_location": "L7150",
       "weight": 1.0
     },
     {
@@ -202359,7 +202359,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L7897",
+      "source_location": "L7903",
       "weight": 1.0
     },
     {
@@ -202370,7 +202370,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9898",
+      "source_location": "L9904",
       "weight": 1.0
     },
     {
@@ -202381,7 +202381,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9908",
+      "source_location": "L9914",
       "weight": 1.0
     },
     {
@@ -202392,7 +202392,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9933",
+      "source_location": "L9939",
       "weight": 1.0
     },
     {
@@ -202403,7 +202403,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6257",
+      "source_location": "L6263",
       "weight": 1.0
     },
     {
@@ -202414,7 +202414,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L6279",
+      "source_location": "L6285",
       "weight": 1.0
     },
     {
@@ -202425,7 +202425,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L872",
+      "source_location": "L875",
       "weight": 1.0
     },
     {
@@ -202436,7 +202436,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8292",
+      "source_location": "L8298",
       "weight": 1.0
     },
     {
@@ -202447,7 +202447,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8400",
+      "source_location": "L8406",
       "weight": 1.0
     },
     {
@@ -202458,7 +202458,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8411",
+      "source_location": "L8417",
       "weight": 1.0
     },
     {
@@ -202469,7 +202469,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8444",
+      "source_location": "L8450",
       "weight": 1.0
     },
     {
@@ -202480,7 +202480,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8465",
+      "source_location": "L8471",
       "weight": 1.0
     },
     {
@@ -202491,7 +202491,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L1376",
+      "source_location": "L1379",
       "weight": 1.0
     },
     {
@@ -202502,7 +202502,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L485",
+      "source_location": "L488",
       "weight": 1.0
     },
     {
@@ -265806,7 +265806,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L2341",
+      "source_location": "L2347",
       "weight": 1.0
     },
     {
@@ -265818,7 +265818,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10182",
+      "source_location": "L10188",
       "weight": 1.0
     },
     {
@@ -265830,7 +265830,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10187",
+      "source_location": "L10193",
       "weight": 1.0
     },
     {
@@ -265842,7 +265842,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10190",
+      "source_location": "L10196",
       "weight": 1.0
     },
     {
@@ -265854,7 +265854,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L10215",
+      "source_location": "L10221",
       "weight": 1.0
     },
     {
@@ -265866,7 +265866,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9904",
+      "source_location": "L9910",
       "weight": 1.0
     },
     {
@@ -265878,7 +265878,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9928",
+      "source_location": "L9934",
       "weight": 1.0
     },
     {
@@ -265890,7 +265890,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9929",
+      "source_location": "L9935",
       "weight": 1.0
     },
     {
@@ -265902,7 +265902,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9942",
+      "source_location": "L9948",
       "weight": 1.0
     },
     {
@@ -265914,7 +265914,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L9935",
+      "source_location": "L9941",
       "weight": 1.0
     },
     {
@@ -265926,7 +265926,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L883",
+      "source_location": "L886",
       "weight": 1.0
     },
     {
@@ -265938,7 +265938,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8451",
+      "source_location": "L8457",
       "weight": 1.0
     },
     {
@@ -265950,7 +265950,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8456",
+      "source_location": "L8462",
       "weight": 1.0
     },
     {
@@ -265962,7 +265962,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8459",
+      "source_location": "L8465",
       "weight": 1.0
     },
     {
@@ -265974,7 +265974,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8485",
+      "source_location": "L8491",
       "weight": 1.0
     },
     {
@@ -265986,7 +265986,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L8467",
+      "source_location": "L8473",
       "weight": 1.0
     },
     {
@@ -265998,7 +265998,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "painel/public/mcp-os/mcp-os-webgl.js",
-      "source_location": "L494",
+      "source_location": "L497",
       "weight": 1.0
     },
     {
@@ -271067,5 +271067,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "d9e0e1b9fcb524acf2cc20617252f77f0882c269"
+  "built_at_commit": "e46aaf64153937fa8381cb2271301f6218064e18"
 }
