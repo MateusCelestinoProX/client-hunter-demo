@@ -69,8 +69,8 @@ function AmbientGlassShaderCanvas({ pausado }: { pausado: boolean }) {
 
     const gl = canvas.getContext('webgl', {
       alpha: true,
-      antialias: true,
-      powerPreference: 'high-performance',
+      antialias: false,
+      powerPreference: 'low-power',
     });
     if (!gl) return;
 
@@ -163,9 +163,15 @@ function AmbientGlassShaderCanvas({ pausado }: { pausado: boolean }) {
       return [(n >> 16 & 255) / 255, (n >> 8 & 255) / 255, (n & 255) / 255];
     };
 
+    let __ecoLastMs = 0;
     const render = () => {
+      if (typeof document !== 'undefined' && document.hidden) { setTimeout(() => requestAnimationFrame(render), 250); return; }
+      const __ecoNow = performance.now();
+      const __ecoStep = (typeof document !== 'undefined' && document.hasFocus && !document.hasFocus()) ? 95 : 33.33;
+      if (__ecoNow - __ecoLastMs < __ecoStep) { animFrameRef.current = requestAnimationFrame(render); return; }
+      __ecoLastMs = __ecoNow;
       if (!canvas || !gl) return;
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const dpr = ((typeof window !== 'undefined' && window.devicePixelRatio > 1.5) ? 0.5 : 0.65);
       const w = canvas.clientWidth;
       const h = canvas.clientHeight;
       if (canvas.width !== w * dpr || canvas.height !== h * dpr) {

@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   "android/assets/www/mcp-os/mcp-os-webgl.js": {
-    "mtime": 1797513145.34693,
-    "seen": 1797514267.080415,
-    "ast_hash": "b866e82fd9fb76e5a2749ad268c7a5d3",
+    "mtime": 1797517573.237889,
+    "seen": 1797517830.314377,
+    "ast_hash": "ffecf987a7452dafe967f2170ab48e34",
     "semantic_hash": ""
   },
   "android/assets/www/mcp-os/ogl.js": {
@@ -312,9 +312,9 @@
     "semantic_hash": ""
   },
   "painel/public/mcp-os/mcp-os-webgl.js": {
-    "mtime": 1797513145.3350396,
-    "seen": 1797514267.084469,
-    "ast_hash": "0b86dd5f71ef82a2b91717180243748f",
+    "mtime": 1797517573.2526493,
+    "seen": 1797517830.3177059,
+    "ast_hash": "61b7f09394f871dd9b977575499de698",
     "semantic_hash": ""
   },
   "painel/public/mcp-os/ogl.js": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "painel/src/app/documentacao/DocumentacaoView.tsx": {
-    "mtime": 1797210778.8902292,
-    "seen": 1797211046.427955,
-    "ast_hash": "670901ccddb1153a1e1232020b99dcdd",
+    "mtime": 1797517736.838187,
+    "seen": 1797517830.31922,
+    "ast_hash": "0db8e55e32e9b42164a262c8a1f175d1",
     "semantic_hash": ""
   },
   "painel/src/app/documentacao/ia/page.tsx": {

@@ -10383,7 +10383,7 @@ function initAcidSquares(ctn, opts = {}) {
   ctn.appendChild(canvas);
 
   const geometry = new Triangle(gl);
-  const uStepsVal = detail === 'low' ? 20 : detail === 'high' ? 48 : 32;
+  const uStepsVal = detail === 'low' ? 16 : detail === 'high' ? 30 : 24;
 
   const vert = `#version 300 es
   in vec2 position; void main() { gl_Position = vec4(position, 0.0, 1.0); }`;
@@ -10412,7 +10412,7 @@ function initAcidSquares(ctn, opts = {}) {
     float spread = clamp(uSpread, 0.05, 0.6); float stepSize = max(uStepSize, 0.0005);
     float glowGain = max(uGlow, 0.0); vec3 tOffset = vec3(0.0, dent, travel);
     vec3 p = vec3(0.0); float s = 0.0; float glow = 0.0;
-    for (int i = 0; i < 64; i++) {
+    for (int i = 0; i < 32; i++) {
       if (float(i) >= uSteps) break;
       p += vec3(dir * s, s); vec3 q = p + tOffset;
       s += density - length(q.xz) + length(ceil(q).xy);

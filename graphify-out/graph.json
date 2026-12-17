@@ -65078,7 +65078,7 @@
       "file_type": "code",
       "norm_label": "documentacaoview()",
       "source_file": "painel/src/app/documentacao/DocumentacaoView.tsx",
-      "source_location": "L230"
+      "source_location": "L236"
     },
     {
       "id": "painel_src_app_documentacao_ia_page_documentacaoiapage",
@@ -208955,7 +208955,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "painel/src/app/documentacao/DocumentacaoView.tsx",
-      "source_location": "L230",
+      "source_location": "L236",
       "weight": 1.0
     },
     {
@@ -271415,5 +271415,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "d7a610cf1ac34e9bdcae85899bbe4f34264f5c56"
+  "built_at_commit": "736438ea3149816784670a14f026557d0bfe92ae"
 }
