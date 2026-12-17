@@ -1,16 +1,16 @@
-# Graph Report - client-hunter-demo  (2026-12-14)
+# Graph Report - client-hunter-demo  (2026-12-17)
 
 ## Corpus Check
-- 159 files · ~847,864 words
+- 159 files · ~848,526 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 6975 nodes · 16088 edges · 165 communities (125 shown, 33 thin omitted)
+- 6983 nodes · 16110 edges · 171 communities (121 shown, 42 thin omitted)
 - Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 954 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e46aaf64`
+- Built from commit: `d7a610cf`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -19,14 +19,14 @@
 - Lt
 - www/mcp-os/three.min.js
 - public/mcp-os/three.min.js
-- Lt
+- pt
 - .toJSON
 - vendor/three.min.js
-- Ce
+- us
 - ws
-- constructor
+- ws
 - copy
-- en
+- Lt
 - constructor
 - .toJSON
 - www/mcp-os/mcp-os-webgl.js
@@ -38,18 +38,18 @@
 - _
 - constructor
 - se
-- ol
+- e
 - Ce
 - pt
 - St
 - ws
-- ws
-- V
+- ds
+- sr
 - e
-- en
+- zl
 - .copy
 - vt
-- us
+- ol
 - vt
 - tn
 - MainActivity
@@ -84,20 +84,20 @@
 - jc
 - Lc
 - painel/package.json
-- be
+- q
 - jc
 - McpOsThemeManager
-- .update
 - q
+- en
 - ks
-- W
+- it
 - ks
 - Lc
 - Lc
 - leadpulse-mcp.mjs
 - xc
 - xc
-- q
+- en
 - jc
 - .copy
 - yc
@@ -107,7 +107,7 @@
 - tn
 - tn
 - .z
-- pt
+- W
 - .z
 - yc
 - prospeccao.ts
@@ -116,21 +116,21 @@
 - ar
 - ar
 - yo
-- .dispatchEvent
+- Ce
 - yo
 - .update
-- zl
-- ._update
+- en
+- wo
 - compilerOptions
 - CLAUDE.md — instruções para o agente
+- V
 - superpool.ts
 - pesquisa.mjs
 - mr
 - site.mjs
 - ls
-- mr
 - ENCICLOPÉDIA MESTRE DE COLD EMAIL & OUTREACH 2026/2027
-- ls
+- fe
 - yo
 - le
 - le
@@ -138,7 +138,7 @@
 - cnpj.mjs
 - ia.mjs
 - SuperPoolClient
-- .rotateOnAxis
+- .update
 - McpOsBackgroundProvider.tsx
 - nc
 - canais_aquisicao.test.mjs
@@ -146,23 +146,23 @@
 - nc
 - nc
 - Comece aqui — a configuração, uma vez só
-- ._update
+- jo
 - GoogleMapsScraperView.tsx
 - CLIENT HUNTER PRO — MANUAL OPERACIONAL PARA AGENTES DE IA
 - A régua — de onde vem a nota, e como mudar a sua
 - O filtro de nicho — três níveis, e a ordem entre eles
 - Plano de Implementação Arquitetural
 - package.json
-- qc
+- ls
 - qc
 - Aprendizados da prospecção
 - O painel — a sua lista numa tela
 - Por que a IA entra em um lugar só
 - As opções de cada etapa
 - gmaps_botasaurus.py
-- bc
+- be
 - Requisitos, tag de site e oportunidade — quem entra e qual venda cabe
-- bc
+- .rotateOnAxis
 - mcp_server.test.mjs
 - build_apk.sh
 - generate_icons.py
@@ -173,6 +173,11 @@
 - sync/route.ts
 - open/[token]/route.ts
 - install_apk.sh
+- qo
+- qo
+- fo
+- wo
+- Ko
 
 ## God Nodes (most connected - your core abstractions)
 1. `_` - 208 edges
@@ -201,155 +206,147 @@
 ## Import Cycles
 - None detected.
 
-## Communities (165 total, 33 thin omitted)
+## Communities (171 total, 42 thin omitted)
 
 ### Community 0 - "Lt"
 Cohesion: 0.02
-Nodes (19): ze, ai, as(), copy(), Ea(), ec, S(), ht() (+11 more)
+Nodes (17): ri(), ai, clone(), copy(), Ea(), ec, S(), s() (+9 more)
 
 ### Community 1 - "Lt"
 Cohesion: 0.02
-Nodes (17): ai, as(), copy(), Ea(), S(), ht(), je, jn() (+9 more)
+Nodes (26): ai, as(), copy(), Ea(), ec, S(), y(), A() (+18 more)
 
 ### Community 2 - "www/mcp-os/three.min.js"
 Cohesion: 0.02
-Nodes (90): Vr(), _a, Ah, ao(), _applyPMREM(), Ba, bind(), bindSkeletons() (+82 more)
+Nodes (82): _a, Ah, _allocateTargets(), ao(), _applyPMREM(), Ba, bind(), _blur() (+74 more)
 
 ### Community 3 - "public/mcp-os/three.min.js"
 Cohesion: 0.02
-Nodes (89): _a, Ah, _allocateTargets(), ao(), _applyPMREM(), Ba, bi(), _blur() (+81 more)
+Nodes (89): Ah, _allocateTargets(), ao(), _applyPMREM(), Ba, bi(), bind(), bindSkeletons() (+81 more)
 
-### Community 4 - "Lt"
-Cohesion: 0.02
-Nodes (7): eh, je, jn(), Lt, Mh, pt(), rh
+### Community 4 - "pt"
+Cohesion: 0.03
+Nodes (4): eh, jt(), Mh, pt()
 
 ### Community 5 - ".toJSON"
-Cohesion: 0.02
-Nodes (24): ac, Al, bl, r(), dc, n(), el, fl (+16 more)
+Cohesion: 0.04
+Nodes (10): ac, Al, r(), el, il(), Ll, ml, nl (+2 more)
 
 ### Community 6 - "vendor/three.min.js"
 Cohesion: 0.02
-Nodes (78): _allocateTargets(), ao(), _applyPMREM(), Ba, bi(), bind(), _blur(), bs (+70 more)
+Nodes (100): _allocateTargets(), ao(), _applyPMREM(), Ba, bind(), _blur(), br(), $c() (+92 more)
 
-### Community 7 - "Ce"
-Cohesion: 0.02
-Nodes (27): Ce, cs, fa, fs, hh, hs, Jl, kl (+19 more)
+### Community 7 - "us"
+Cohesion: 0.05
+Nodes (12): clone(), cs, fs, hs, Jl, kl, Kn, Ql (+4 more)
 
 ### Community 8 - "ws"
-Cohesion: 0.03
-Nodes (72): Re(), _allocateTargets(), bi(), bs, d(), u(), dispose(), ds() (+64 more)
+Cohesion: 0.06
+Nodes (51): bi(), bs, dispose(), ds(), F(), G(), k(), V() (+43 more)
 
-### Community 9 - "constructor"
+### Community 9 - "ws"
 Cohesion: 0.04
-Nodes (54): br(), ci, co(), constructor(), d(), u(), Da, v() (+46 more)
+Nodes (78): bs, constructor(), d(), u(), dispose(), ei, s(), y() (+70 more)
 
 ### Community 10 - "copy"
 Cohesion: 0.03
-Nodes (12): ai, clone(), copy(), ec, S(), A(), jt(), Ne (+4 more)
+Nodes (13): ai, copy(), ec, S(), A(), Ne, re, rh (+5 more)
 
-### Community 11 - "en"
+### Community 11 - "Lt"
 Cohesion: 0.03
-Nodes (19): ri(), Ea(), en, fi(), Ga, hh, ls(), V() (+11 more)
+Nodes (8): ri(), as(), Ea(), en, is(), jn(), Lt, os()
 
 ### Community 12 - "constructor"
-Cohesion: 0.05
-Nodes (47): ze, br(), ca, cl, constructor(), Da, v(), i() (+39 more)
+Cohesion: 0.04
+Nodes (57): ze, br(), ca, co(), constructor(), d(), u(), Da (+49 more)
 
 ### Community 13 - ".toJSON"
-Cohesion: 0.02
-Nodes (14): ac, Al, bl, r(), el, fl, gl, Ll (+6 more)
+Cohesion: 0.03
+Nodes (11): ac, Al, r(), el, Ll, ml, nl, Rl (+3 more)
 
 ### Community 14 - "www/mcp-os/mcp-os-webgl.js"
 Cohesion: 0.05
-Nodes (62): buildStrandsPalette(), easePower2InOut(), getOptimizedDPR(), hexToRgb(), hexToRgbArr(), initAcidSquares(), initAntigravity(), initAurora() (+54 more)
+Nodes (64): buildStrandsPalette(), easePower2InOut(), flushPendingResumes(), getOptimizedDPR(), hexToRgb(), hexToRgbArr(), initAcidSquares(), initAntigravity() (+56 more)
 
 ### Community 15 - "se"
 Cohesion: 0.03
-Nodes (12): as(), dl, ht(), ia, is(), la, oi(), os() (+4 more)
+Nodes (7): ht(), ia, la, se, vi(), h(), yt
 
 ### Community 16 - "se"
-Cohesion: 0.03
-Nodes (8): Da, ec, ia, la, se, vi(), h(), yt
+Cohesion: 0.04
+Nodes (3): ia, se, yt
 
 ### Community 17 - "_"
 Cohesion: 0.03
-Nodes (54): _, ae(), at, bs(), bt(), ce(), ct(), dt (+46 more)
+Nodes (52): _, ae(), at, bs(), bt(), ce(), ct(), dt (+44 more)
 
 ### Community 18 - "public/mcp-os/mcp-os-webgl.js"
 Cohesion: 0.05
-Nodes (61): buildStrandsPalette(), easePower2InOut(), getOptimizedDPR(), hexToRgb(), hexToRgbArr(), initAcidSquares(), initAntigravity(), initAurora() (+53 more)
+Nodes (64): buildStrandsPalette(), easePower2InOut(), flushPendingResumes(), getOptimizedDPR(), hexToRgb(), hexToRgbArr(), initAcidSquares(), initAntigravity() (+56 more)
 
 ### Community 19 - ".toJSON"
 Cohesion: 0.03
-Nodes (15): ac, Al, r(), clone(), el, go, il(), Ll (+7 more)
+Nodes (14): ac, Al, bl, r(), dc, el, fl, gl (+6 more)
 
 ### Community 20 - "_"
 Cohesion: 0.03
-Nodes (50): _, ae(), at, bs(), bt(), ce(), ct(), dt (+42 more)
+Nodes (52): _, ae(), at, bs(), bt(), ce(), ct(), dt (+44 more)
 
 ### Community 21 - "constructor"
-Cohesion: 0.07
-Nodes (48): br(), ci, constructor(), d(), u(), dc, i(), ei (+40 more)
+Cohesion: 0.05
+Nodes (43): ca, constructor(), d(), u(), Da, v(), ei, s() (+35 more)
 
 ### Community 22 - "se"
 Cohesion: 0.03
-Nodes (5): ia, la, oi(), se, yt
+Nodes (8): as(), Da, ia, is(), la, os(), se, yt
 
-### Community 23 - "ol"
+### Community 23 - "e"
 Cohesion: 0.04
-Nodes (27): bindSkeletons(), cl, n(), dl, ic, ii, load(), oc (+19 more)
+Nodes (30): bindSkeletons(), cl, i(), dl, hl, ic, ii, il() (+22 more)
 
 ### Community 24 - "Ce"
-Cohesion: 0.04
-Nodes (16): Ce, fa, gs, $l, y(), parseObject(), qn, sh (+8 more)
+Cohesion: 0.05
+Nodes (11): Te(), Ce, fa, $l, parseObject(), qn, sh, ta (+3 more)
 
 ### Community 25 - "pt"
 Cohesion: 0.03
-Nodes (3): eh, jt(), pt()
-
-### Community 26 - "St"
-Cohesion: 0.03
-Nodes (8): fs, Jl, kl, Kn, Ql, St, vl(), Yl
+Nodes (8): eh, je, jt(), pt(), _s(), n(), updateMatrixWorld(), Dt()
 
 ### Community 27 - "ws"
-Cohesion: 0.05
-Nodes (52): dispose(), ds(), F(), G(), k(), V(), z(), Et (+44 more)
+Cohesion: 0.06
+Nodes (49): bi(), bs, dispose(), ds(), F(), G(), k(), V() (+41 more)
 
-### Community 28 - "ws"
-Cohesion: 0.05
-Nodes (51): dispose(), ds(), F(), G(), k(), V(), z(), Et (+43 more)
+### Community 28 - "ds"
+Cohesion: 0.11
+Nodes (22): ds(), F(), G(), k(), V(), z(), ge, F() (+14 more)
 
-### Community 29 - "V"
-Cohesion: 0.05
-Nodes (16): cr, De(), er, ji(), ke, ki(), qi(), sr() (+8 more)
+### Community 29 - "sr"
+Cohesion: 0.06
+Nodes (16): cr, er, v(), ke, ki(), sr(), C(), et() (+8 more)
 
 ### Community 30 - "e"
-Cohesion: 0.05
-Nodes (26): bindSkeletons(), cl, dl, hl, ic, il(), load(), oc (+18 more)
+Cohesion: 0.04
+Nodes (34): ze, cl, i(), n(), dl, er(), H(), O() (+26 more)
 
-### Community 31 - "en"
-Cohesion: 0.05
-Nodes (15): ca, co(), v(), en, fo(), mn, mo(), l() (+7 more)
+### Community 31 - "zl"
+Cohesion: 0.11
+Nodes (7): n(), fo(), mo(), l(), pc, po, zl
 
 ### Community 32 - ".copy"
 Cohesion: 0.05
-Nodes (26): er, v(), he(), Ie(), ke, Lt, Ne(), nn() (+18 more)
+Nodes (24): er, v(), he(), Ie(), ke, Lt, Ne(), or (+16 more)
 
-### Community 33 - "vt"
-Cohesion: 0.03
-Nodes (5): bl, fl, gl, vt, zo
-
-### Community 34 - "us"
-Cohesion: 0.05
-Nodes (15): clone(), fs, Jl, kl, Kn, Ql, _s(), n() (+7 more)
+### Community 34 - "ol"
+Cohesion: 0.04
+Nodes (23): bindSkeletons(), cl, n(), dl, ic, load(), oc, ol (+15 more)
 
 ### Community 35 - "vt"
 Cohesion: 0.03
-Nodes (5): ct(), es(), ns(), vt, Yl
+Nodes (5): bl, dc, fl, gl, vt
 
 ### Community 36 - "tn"
-Cohesion: 0.04
-Nodes (12): _a, bo, Do, dt(), $e(), is(), ms(), Qe() (+4 more)
+Cohesion: 0.05
+Nodes (11): _a, bo, Do, dt(), $e(), is(), ms(), Qe() (+3 more)
 
 ### Community 37 - "MainActivity"
 Cohesion: 0.07
@@ -361,35 +358,27 @@ Nodes (42): anosDesde(), COR, DetalheProspeccao(), DIAGNOSTICO, dynamic, notaGoo
 
 ### Community 39 - "tn"
 Cohesion: 0.05
-Nodes (10): bo, dt(), $e(), ic, ms(), parseMaterials(), Qe(), ss() (+2 more)
+Nodes (9): bo, dt(), $e(), ms(), Qe(), Rs, ss(), tn (+1 more)
 
 ### Community 40 - "Ce"
-Cohesion: 0.05
-Nodes (13): Ee(), Te(), Ce, ci, fa, $l, parseObject(), pi() (+5 more)
+Cohesion: 0.02
+Nodes (35): _e(), Ce, ci, clone(), fa, fs, hh, hs (+27 more)
 
 ### Community 41 - ".constructor"
 Cohesion: 0.04
-Nodes (11): Aa, Ah, bt, ct(), es(), li(), ns(), Ra (+3 more)
+Nodes (12): Aa, Ah, bt, ct(), es(), li(), ns(), qc (+4 more)
 
 ### Community 42 - "sendportal.ts"
 Cohesion: 0.08
 Nodes (37): dynamic, dynamic, dynamic, GET(), FormNovaCampanha(), dynamic, NovaCampanhaPage(), dynamic (+29 more)
 
 ### Community 43 - "vt"
-Cohesion: 0.04
-Nodes (3): Rs, Vs, vt
-
-### Community 44 - "At"
-Cohesion: 0.06
-Nodes (3): At, fe, pe
+Cohesion: 0.03
+Nodes (4): bl, fl, gl, vt
 
 ### Community 45 - "lucide-react"
 Cohesion: 0.08
 Nodes (31): body, display, metadata, viewport, BotaoEnriquecerBI(), handleEnriquecer(), ScriptsAbordagemProps, ComandoItem (+23 more)
-
-### Community 46 - "At"
-Cohesion: 0.06
-Nodes (3): xe(), At, fe
 
 ### Community 47 - "prospectar.mjs"
 Cohesion: 0.10
@@ -404,24 +393,32 @@ Cohesion: 0.06
 Nodes (6): cr, De(), ji(), ki(), qi(), V
 
 ### Community 51 - "tn"
-Cohesion: 0.05
-Nodes (9): bo, dt(), $e(), is(), ms(), Qe(), ss(), tn (+1 more)
+Cohesion: 0.04
+Nodes (12): _a, bo, Do, dt(), $e(), ms(), Qe(), Rs (+4 more)
+
+### Community 52 - "pt"
+Cohesion: 0.03
+Nodes (6): eh, jt(), pt(), _s(), n(), updateMatrixWorld()
 
 ### Community 53 - "bt"
-Cohesion: 0.05
-Nodes (13): Aa, bt, ct(), ei, es(), ii, li(), ns() (+5 more)
+Cohesion: 0.04
+Nodes (17): Re(), Aa, bt, ct(), ei, es(), gs, ii (+9 more)
 
 ### Community 54 - "W"
-Cohesion: 0.05
-Nodes (15): bi(), Fs(), _i(), on, pn, pt, rn, rr (+7 more)
+Cohesion: 0.07
+Nodes (12): bi(), Fs(), _i(), on, pn, pt, Si(), un (+4 more)
+
+### Community 56 - "St"
+Cohesion: 0.03
+Nodes (8): fs, Jl, kl, Kn, Ql, St, vl(), Yl
 
 ### Community 57 - ".constructor"
 Cohesion: 0.05
-Nodes (11): Aa, bt, ca, ei, ii, li(), parseTextures(), Ra (+3 more)
+Nodes (9): Aa, bt, ct(), es(), li(), ns(), Ra, Tt (+1 more)
 
 ### Community 58 - "sn"
-Cohesion: 0.05
-Nodes (11): an, cn, dn, fn, hn, ln, on, pn (+3 more)
+Cohesion: 0.04
+Nodes (12): an, cn, dn, fn, hn, la, ln, on (+4 more)
 
 ### Community 59 - "sn"
 Cohesion: 0.05
@@ -429,11 +426,11 @@ Nodes (11): an, cn, dn, fn, hn, ln, on, pn (+3 more)
 
 ### Community 60 - "U"
 Cohesion: 0.05
-Nodes (17): ai(), ci(), di(), fi(), gi(), hi(), ii(), li() (+9 more)
+Nodes (15): ai(), ci(), di(), gi(), hi(), ii(), li(), mi() (+7 more)
 
 ### Community 61 - "sn"
-Cohesion: 0.05
-Nodes (10): an, cn, dn, fn, hn, ln, on, pn (+2 more)
+Cohesion: 0.04
+Nodes (12): an, cn, dn, fn, hn, ln, ls(), on (+4 more)
 
 ### Community 62 - "places.mjs"
 Cohesion: 0.11
@@ -441,7 +438,7 @@ Nodes (30): CANAIS_DISPONIVEIS, coletarLeads(), inserirLead(), env, RAIZ, buscar
 
 ### Community 63 - "U"
 Cohesion: 0.05
-Nodes (15): ai(), ci(), di(), fi(), gi(), hi(), ii(), li() (+7 more)
+Nodes (17): ai(), ci(), di(), fi(), gi(), hi(), ii(), li() (+9 more)
 
 ### Community 64 - "McpOsThemeManager"
 Cohesion: 0.10
@@ -459,65 +456,53 @@ Nodes (4): bc, getInput(), getOutput(), Lc
 Cohesion: 0.06
 Nodes (34): nextConfig, dependencies, lucide-react, next, pg, react, react-dom, server-only (+26 more)
 
-### Community 69 - "be"
-Cohesion: 0.07
-Nodes (12): be(), br, gt, K, kr, nr, rn, l() (+4 more)
-
-### Community 70 - "jc"
-Cohesion: 0.07
-Nodes (3): bind(), getValue(), jc
+### Community 69 - "q"
+Cohesion: 0.08
+Nodes (9): As(), br, p(), gr, K, kr, nr, q (+1 more)
 
 ### Community 71 - "McpOsThemeManager"
 Cohesion: 0.12
 Nodes (11): ALL_IMAGES, FLOWERS_IMAGES, GALLERY_PRESETS, GYM_IMAGES, IMAGE_GALLERIES, isGalleryPreset(), MOTIVATION_IMAGES, RED_IMAGES (+3 more)
 
-### Community 72 - ".update"
+### Community 72 - "q"
 Cohesion: 0.08
-Nodes (8): br, cs, is, K, kr, nr, Ys(), zr
-
-### Community 73 - "q"
-Cohesion: 0.08
-Nodes (9): kr(), vr(), As(), en, p(), gr, q, sn (+1 more)
+Nodes (10): As(), br, gr, K, kr, nr, q, Vr() (+2 more)
 
 ### Community 74 - "ks"
 Cohesion: 0.10
 Nodes (3): ge(), ks, me()
 
-### Community 75 - "W"
-Cohesion: 0.11
-Nodes (6): Ds(), it, on, St, un, W
+### Community 75 - "it"
+Cohesion: 0.14
+Nodes (4): Ds(), it, St, ui()
 
 ### Community 76 - "ks"
 Cohesion: 0.10
 Nodes (3): ge(), ks, me()
 
 ### Community 77 - "Lc"
-Cohesion: 0.09
-Nodes (3): getInput(), getOutput(), Lc
+Cohesion: 0.08
+Nodes (4): bc, getInput(), getOutput(), Lc
 
 ### Community 78 - "Lc"
-Cohesion: 0.09
-Nodes (3): getInput(), getOutput(), Lc
+Cohesion: 0.08
+Nodes (4): bc, getInput(), getOutput(), Lc
 
 ### Community 79 - "leadpulse-mcp.mjs"
 Cohesion: 0.16
 Nodes (23): buscarAnuncios(), ehDaEmpresa(), GENERICAS, normal(), POR_EMPRESA, resumirAnuncios(), buscarDecisoresLinkedIn(), detectarTechStack() (+15 more)
 
-### Community 82 - "q"
-Cohesion: 0.10
-Nodes (6): As(), en, p(), gr, q, sn
-
 ### Community 84 - ".copy"
-Cohesion: 0.10
-Nodes (9): v(), he(), Lt, Ot, j(), tr, R(), ur() (+1 more)
+Cohesion: 0.09
+Nodes (10): he(), Ie(), Lt, Ne(), or, Ot, Ti(), ur() (+2 more)
 
 ### Community 88 - "it"
 Cohesion: 0.14
-Nodes (4): Ds(), it, St, ui()
+Nodes (3): Ds(), it, St
 
 ### Community 89 - "tn"
-Cohesion: 0.15
-Nodes (6): fr(), A(), E(), m(), ns(), tn
+Cohesion: 0.13
+Nodes (7): fr(), A(), E(), m(), p(), ns(), tn
 
 ### Community 90 - "tn"
 Cohesion: 0.15
@@ -527,9 +512,9 @@ Nodes (6): fr(), A(), E(), m(), ns(), tn
 Cohesion: 0.08
 Nodes (4): Gs(), Hs(), qs(), Xs()
 
-### Community 92 - "pt"
-Cohesion: 0.09
-Nodes (8): bi(), _i(), pn, pt, Si(), Ti(), vi(), zi()
+### Community 92 - "W"
+Cohesion: 0.06
+Nodes (14): bi(), Fs(), _i(), on, pn, pt, rn, Si() (+6 more)
 
 ### Community 93 - ".z"
 Cohesion: 0.08
@@ -540,44 +525,36 @@ Cohesion: 0.14
 Nodes (19): dynamic, GET(), GoogleMapsScraperView(), dynamic, MapsScraperPage(), Prospeccao(), formatarLeadSqlite(), getSqliteDb() (+11 more)
 
 ### Community 96 - "be"
-Cohesion: 0.11
-Nodes (10): be(), Ie(), Ne(), nn(), or, l(), Se(), h() (+2 more)
+Cohesion: 0.14
+Nodes (9): be(), gt, nn(), rn, l(), Se(), zr, h() (+1 more)
 
 ### Community 97 - "._update"
 Cohesion: 0.10
-Nodes (3): jo, Ko, wo
+Nodes (4): jo, Ko, wo, xo
 
 ### Community 98 - "ar"
-Cohesion: 0.17
-Nodes (3): ar, dr(), pr()
+Cohesion: 0.08
+Nodes (8): ar, dr(), kt(), mr, Ot, pr(), Ut(), yr
 
 ### Community 99 - "ar"
-Cohesion: 0.19
+Cohesion: 0.16
 Nodes (3): ar, dr(), pr()
 
-### Community 100 - "yo"
-Cohesion: 0.14
-Nodes (3): jo, qo, yo
-
-### Community 101 - ".dispatchEvent"
-Cohesion: 0.13
-Nodes (6): gn(), gs, o(), v(), ys, Re()
-
-### Community 102 - "yo"
-Cohesion: 0.14
-Nodes (3): jo, qo, yo
+### Community 101 - "Ce"
+Cohesion: 0.05
+Nodes (8): Ce, gs, sh, ts(), Wl, v(), ys, Ee()
 
 ### Community 103 - ".update"
-Cohesion: 0.13
-Nodes (5): cs, Fs(), is, rr, Ys()
+Cohesion: 0.16
+Nodes (4): cs, is, rr, Ys()
 
-### Community 104 - "zl"
-Cohesion: 0.12
-Nodes (7): n(), fo(), mo(), l(), parseShapes(), po, zl
+### Community 104 - "en"
+Cohesion: 0.05
+Nodes (16): ca, cs, v(), en, fo(), go, hs, mn (+8 more)
 
-### Community 105 - "._update"
-Cohesion: 0.12
-Nodes (3): Ko, wo, xo
+### Community 105 - "wo"
+Cohesion: 0.18
+Nodes (3): jo, wo, xo
 
 ### Community 107 - "compilerOptions"
 Cohesion: 0.11
@@ -586,6 +563,10 @@ Nodes (18): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModu
 ### Community 108 - "CLAUDE.md — instruções para o agente"
 Cohesion: 0.11
 Nodes (15): 1.1 O painel — a lista numa tela, 1. As possibilidades, 2.1 Os campos do nicho, 2. O cliente ideal — antes de qualquer nicho novo, 3. O que precisa estar configurado, 4.1 Aprendizados — a pasta melhora com o uso, 4. As travas — o que você NUNCA faz sozinho, 5. As armadilhas — o erro × o que ele significa (+7 more)
+
+### Community 109 - "V"
+Cohesion: 0.09
+Nodes (4): De(), ji(), qi(), V
 
 ### Community 110 - "superpool.ts"
 Cohesion: 0.20
@@ -603,10 +584,6 @@ Nodes (4): kt(), mr, Ut(), yr
 Cohesion: 0.23
 Nodes (14): sinaisMarketing(), normalizarTelefone(), alcancar(), baixar(), enriquecerSite(), extrairDoHtml(), juntarLinks(), PAGINAS_INTERNAS (+6 more)
 
-### Community 115 - "mr"
-Cohesion: 0.15
-Nodes (4): kt(), mr, Ut(), yr
-
 ### Community 116 - "ENCICLOPÉDIA MESTRE DE COLD EMAIL & OUTREACH 2026/2027"
 Cohesion: 0.13
 Nodes (14): 1. O NOVO CENÁRIO DE DELIVERABILITY (2026/2027), 2. A PSICOLOGIA DE COPY & A FÓRMULA DE ALEX HORMOZI, 3. A CIÊNCIA DOS 10 MILHÕES DE COLD EMAILS TESTADOS, 4. O PLAYBOOK DE CADÊNCIA EM 3 TOQUES (CADENCE ENGINE), 5. REGRAS DE IMPLEMENTAÇÃO NO CLIENT HUNTER & N8N, A Equação de Valor no Cold Outreach (Alex Hormozi), As Novas Regras Globais (Google Workspace & Microsoft 365), ENCICLOPÉDIA MESTRE DE COLD EMAIL & OUTREACH 2026/2027 (+6 more)
@@ -623,9 +600,9 @@ Nodes (12): cnpjValido(), consultarCnpj(), doBrasilApi(), doCnpjWs(), emailRecei
 Cohesion: 0.23
 Nodes (11): arquivoIa(), curto(), filas(), gravarRespostas(), LOTE_IA, montarPendentes(), PARA_A_IA(), PORTES (+3 more)
 
-### Community 125 - ".rotateOnAxis"
-Cohesion: 0.18
-Nodes (3): Ee(), Te(), xe()
+### Community 125 - ".update"
+Cohesion: 0.16
+Nodes (4): cs, is, rr, Ys()
 
 ### Community 126 - "McpOsBackgroundProvider.tsx"
 Cohesion: 0.29
@@ -687,9 +664,17 @@ Nodes (7): 1. Achar as empresas, 2. Ler o site, 3. Pesquisar no Google o que fal
 Cohesion: 0.33
 Nodes (5): extrair_place_id(), main(), Motor Nativo Google Maps Scraper (Integrado do repositório google-maps-…, Extrai ou sintetiza um ID único determinístico para deduplicação no banco., run_scraper_botasaurus()
 
+### Community 147 - "be"
+Cohesion: 0.16
+Nodes (7): be(), gt, nn(), l(), Se(), h(), l()
+
 ### Community 148 - "Requisitos, tag de site e oportunidade — quem entra e qual venda cabe"
 Cohesion: 0.33
 Nodes (5): 1. Requisito elimina, 2. A tag de site separa as vendas, 3. Oportunidade: o marketing do site está fraco?, Juntando tudo, Requisitos, tag de site e oportunidade — quem entra e qual venda cabe
+
+### Community 149 - ".rotateOnAxis"
+Cohesion: 0.20
+Nodes (3): Ee(), Te(), xe()
 
 ### Community 150 - "mcp_server.test.mjs"
 Cohesion: 0.40
@@ -703,25 +688,29 @@ Nodes (3): JAVA_HOME, PATH, build_apk.sh script
 Cohesion: 0.67
 Nodes (3): create_master_icon(), main(), generate_icons.py Gera ícones profissionais oficiais em alta definição para o…
 
+### Community 167 - "fo"
+Cohesion: 0.24
+Nodes (4): fo(), mo(), l(), po
+
 ## Knowledge Gaps
-- **325 isolated node(s):** `SOFT_IMAGES`, `MOTIVATION_IMAGES`, `GYM_IMAGES`, `FLOWERS_IMAGES`, `RED_IMAGES` (+320 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2138 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **33 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **329 isolated node(s):** `SOFT_IMAGES`, `MOTIVATION_IMAGES`, `GYM_IMAGES`, `FLOWERS_IMAGES`, `RED_IMAGES` (+324 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2142 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **42 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ws()` connect `ws` to `.copy`, `Lt`, `vt`, `tn`, `.dispatchEvent`, `vendor/three.min.js`, `Ce`, `yo`, `.constructor`, `se`, `constructor`, `St`, `ol`, `en`?**
+- **Why does `ws()` connect `ws` to `.copy`, `Lt`, `public/mcp-os/three.min.js`, `vt`, `en`, `tn`, `pt`, `se`, `yo`, `Ce`, `.constructor`, `St`, `ds`, `e`?**
   _High betweenness centrality (0.068) - this node is a cross-community bridge._
-- **Why does `_` connect `_` to `Lt`, `Lt`, `Ce`, `public/mcp-os/mcp-os-webgl.js`, `.copy`, `At`, `V`, `U`, `be`, `q`, `W`, `ks`, `tn`, `pt`, `.z`, `ar`, `.dispatchEvent`, `.update`, `mr`, `le`, `.rotateOnAxis`?**
+- **Why does `ws()` connect `ws` to `.copy`, `Lt`, `vt`, `tn`, `Ce`, `vendor/three.min.js`, `yo`, `.constructor`, `se`, `constructor`, `St`, `e`, `pt`?**
   _High betweenness centrality (0.067) - this node is a cross-community bridge._
-- **Why does `ws()` connect `ws` to `.copy`, `Lt`, `us`, `public/mcp-os/three.min.js`, `vt`, `constructor`, `tn`, `se`, `yo`, `Ce`, `.constructor`, `St`, `e`?**
-  _High betweenness centrality (0.066) - this node is a cross-community bridge._
+- **Why does `_` connect `_` to `Lt`, `Lt`, `vendor/three.min.js`, `public/mcp-os/mcp-os-webgl.js`, `be`, `Ce`, `e`, `.copy`, `V`, `U`, `q`, `en`, `it`, `ks`, `tn`, `W`, `.z`, `ar`, `Ce`, `.update`, `fe`, `le`?**
+  _High betweenness centrality (0.063) - this node is a cross-community bridge._
 - **What connects `SOFT_IMAGES`, `MOTIVATION_IMAGES`, `GYM_IMAGES` to the rest of the system?**
-  _325 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _329 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Lt` be split into smaller, more focused modules?**
-  _Cohesion score 0.019127316198445904 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.02069115409693545 - nodes in this community are weakly interconnected._
 - **Should `Lt` be split into smaller, more focused modules?**
-  _Cohesion score 0.024643078833022965 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.020132931447561637 - nodes in this community are weakly interconnected._
 - **Should `www/mcp-os/three.min.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.017733990147783252 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.020264681555004136 - nodes in this community are weakly interconnected._
